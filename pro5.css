@@ -1,0 +1,15 @@
+.box{
+    height:100px;
+    width:100px;
+    background-color: rgb(225, 0, 255);
+    transition: all 2s;
+    background-image:url(image.png);
+    
+}
+
+.box:hover {
+    width: 500px;
+    height: 500px;
+    background-image: url(image1.png);
+    border-radius: 50%;
+}

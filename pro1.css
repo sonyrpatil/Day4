@@ -1,0 +1,23 @@
+.box{
+    padding: 10px;
+    background-color: lightblue;
+    border: 1px solid black;
+    margin: 5px;
+}
+.block{
+    display: block;
+    background-color: lightcoral;
+}
+.inline{
+    display: inline;
+    background-color: lightgreen;
+}
+.inline-block{
+    display: inline-block;
+    background-color: yellowgreen;
+    width: 100px;
+    height: 100px;
+}
+.none{
+    display:none;
+}

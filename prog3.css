@@ -1,0 +1,11 @@
+.box{
+    height: 250px;
+    width: 250px;
+    border: 10px solid black;
+    background-color: aqua;
+    border-radius: 50%;
+    /* position: relative; */
+    /* position: fixed; */
+     position: sticky;
+    top: 100px;
+}

@@ -1,0 +1,22 @@
+:root{
+    --main-color: blue;
+    --text-color: white;
+    --hover-color: orange;
+    body{
+     background-color: var(--main-color);/*blue*/
+     color: var(--text-color);
+     font-family: orange;
+}
+h1{
+    border-bottom: 3px solid var(--main-color) ;/*repeated color*/
+}
+button{
+    background-color: var(--main-color);/*repeated color*/
+    color: var(--text-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+button:hover{
+    background-color:  var(--main-color); /*dark shade*/
+}
